@@ -112,6 +112,7 @@
 	<remote model="gbx3" rcType="0" codeName="gb0" displayName="GigaBlue X3" />
 	<remote model="gbx34k" rcType="0" codeName="gb3" displayName="GigaBlue 34K" />
 	<remote model="gbx3h" rcType="0" codeName="gb2" displayName="GigaBlue 3H" />
+	<remote model="gtxcombo" rcType="0" codeName="gt0" displayName="GTMEDIA GTX combo" />
 	<remote model="hitube4k" rcType="0" codeName="hitube1" displayName="Hitube 4K" />
 	<remote model="hitube4kpro" rcType="0" codeName="hitube2" displayName="Hitube 4K Pro" />
 	<remote model="hitube4kplus" rcType="0" codeName="hitube2" displayName="Hitube 4K Combo Plus" />
