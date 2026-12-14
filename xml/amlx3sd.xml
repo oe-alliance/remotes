@@ -1,0 +1,46 @@
+<rcs>
+	<rc>
+		<button id="KEY_POWER" label="POWER" pos="40,36" />
+		<button id="KEY_MUTE" label="MUTE" pos="110,36" />
+		<button id="KEY_1" label="1" pos="42,76" />
+		<button id="KEY_2" label="2" pos="75,76" />
+		<button id="KEY_3" label="3" pos="108,76" />
+		<button id="KEY_4" label="4" pos="42,102" />
+		<button id="KEY_5" label="5" pos="75,102" />
+		<button id="KEY_6" label="6" pos="108,102" />
+		<button id="KEY_7" label="7" pos="42,128" />
+		<button id="KEY_8" label="8" pos="75,128" />
+		<button id="KEY_9" label="9" pos="108,128" />
+		<button id="KEY_BACK" label="BACK" pos="42,154" />
+		<button id="KEY_0" label="0" pos="75,154" />
+		<button id="KEY_TEXT" label="TEXT" pos="108,154" />
+		<button id="KEY_RED" label="RED" pos="33,186" />
+		<button id="KEY_GREEN" label="GREEN" pos="61,186" />
+		<button id="KEY_YELLOW" label="YELLOW" pos="89,186" />
+		<button id="KEY_BLUE" label="BLUE" pos="117,186" />
+		<button id="KEY_MENU" label="MENU" pos="30,214" />
+		<button id="KEY_EXIT" label="EXIT" pos="120,214" />
+		<button id="KEY_UP" label="UP" pos="75,227" />
+		<button id="KEY_LEFT" label="LEFT" pos="50,252" />
+		<button id="KEY_OK" label="OK" pos="75,252" />
+		<button id="KEY_RIGHT" label="RIGHT" pos="100,252" />
+		<button id="KEY_DOWN" label="DOWN" pos="75,277" />
+		<button id="KEY_INFO" label="INFO" pos="30,290" />
+		<button id="KEY_EPG" label="EPG" pos="120,290" />
+		<button id="KEY_VOLUMEUP" label="VOL+" pos="35,322" />
+		<button id="KEY_HOME" label="HOME" pos="75,322" />
+		<button id="KEY_CHANNELUP" label="CH+" pos="115,322" />
+		<button id="KEY_VOLUMEDOWN" label="VOL-" pos="35,350" />
+		<button id="KEY_AUDIO" label="AUDIO" pos="75,350" />
+		<button id="KEY_CHANNELDOWN" label="CH-" pos="115,350" />
+		<button id="KEY_REWIND" label="REW" pos="42,384" />
+		<button id="KEY_PLAYPAUSE" label="PLAY/PAUSE" pos="75,384" />
+		<button id="KEY_FASTFORWARD" label="FF" pos="108,384" />
+		<button id="KEY_RECORD" label="REC" pos="42,410" />
+		<button id="KEY_STOP" label="STOP" pos="75,410" />
+		<button id="KEY_SUBTITLE" label="SUB" pos="108,410" />
+		<button id="KEY_FAVORITES" label="FAV" pos="42,436" />
+		<button id="KEY_PVR" label="PVR" pos="75,436" />
+		<button id="KEY_TV" label="TV" pos="108,436" />
+	</rc>
+</rcs>

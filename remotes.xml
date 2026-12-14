@@ -4,6 +4,7 @@
 	<remote model="9911lx" rcType="0" codeName="protek2" displayName="9911lx" />
 	<remote model="9920lx" rcType="0" codeName="protek2" displayName="9920lx" />
 	<remote model="alien5" rcType="0" codeName="amiko3" displayName="Alien 5" />
+	<remote model="amlx3sd" rcType="0" codeName="amlx3sd" displayName="Amlogic S905X3 SD" />
 	<remote model="anadol4k" rcType="0" codeName="anadol1" displayName="Anadol 4K" />
 	<remote model="anadol4kv2" rcType="0" codeName="anadol1" displayName="Anadol 4K V2" />
 	<remote model="anadol4kcombo" rcType="0" codeName="anadol1" displayName="Anadol Combo 4K UHD" />
