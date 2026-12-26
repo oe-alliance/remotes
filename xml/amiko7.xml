@@ -1,0 +1,52 @@
+<rcs>
+	<rc>
+		<button id="KEY_POWER" label="POWER" pos="39,15" />
+		<button id="KEY_MUTE" label="MUTE" pos="122,17" />
+		<button id="KEY_MENU" label="MENU" pos="39,53" />
+		<button id="KEY_EXIT" label="BACK" pos="122,55" />
+		<button id="KEY_UP" label="UP" pos="83,73" />
+		<button id="KEY_LEFT" label="LEFT" pos="49,102" />
+		<button id="KEY_OK" label="OK" pos="80,106" />
+		<button id="KEY_RIGHT" label="RIGHT" pos="113,106" />
+		<button id="KEY_DOWN" label="DOWN" pos="85,137" />
+		<button id="KEY_CHANNELDOWN" label="SCROLL LEFT" pos="31,102" />
+		<button id="KEY_CHANNELUP" label="SCROLL RIGHT" pos="130,112" />
+		<button id="KEY_REWIND" label="&lt;&lt;" pos="38,160" />
+		<button id="KEY_HOME" label="HOME" pos="83,170" />
+		<button id="KEY_FASTFORWARD" label="&gt;&gt;" pos="123,161" />
+		<button id="KEY_RED" label="RED" pos="36,204" />
+		<button id="KEY_GREEN" label="GREEN" pos="67,203" />
+		<button id="KEY_YELLOW" label="YELLOW" pos="98,203" />
+		<button id="KEY_BLUE" label="BLUE" pos="126,205" />
+		<button id="KEY_VOLUMEDOWN" label="VOL-" pos="36,236" />
+		<button id="KEY_VOLUMEUP" label="VOL+" pos="126,237" />
+		<button id="KEY_EPG" label="EPG" pos="43,272" />
+		<button id="KEY_INFO" label="INFO" pos="83,272" />
+		<button id="KEY_SEARCH" label="SEARCH" pos="122,275" />
+		<button id="KEY_1" label="1" pos="43,307" />
+		<button id="KEY_2" label="2" pos="84,306" />
+		<button id="KEY_3" label="3" pos="122,309" />
+		<button id="KEY_4" label="4" pos="43,342" />
+		<button id="KEY_5" label="5" pos="84,341" />
+		<button id="KEY_6" label="6" pos="122,344" />
+		<button id="KEY_7" label="7" pos="44,377" />
+		<button id="KEY_8" label="8" pos="84,376" />
+		<button id="KEY_9" label="9" pos="122,378" />
+		<button id="KEY_RECORD" label="RECORD" pos="43,411" />
+		<button id="KEY_0" label="0" pos="84,411" />
+		<button id="KEY_PLAYPAUSE" label="F1" pos="122,412" />
+		<!-- a second meaning after or together with HOME -->
+		<button id="KEY_STOP" label="HOME + F1" pos="122,412" />
+		<button id="KEY_PLAY" label="HOME + UP" pos="83,73" />
+		<button id="KEY_PREVIOUS" label="HOME + &lt;&lt;" pos="38,160" />
+		<button id="KEY_NEXT" label="HOME + &gt;&gt;" pos="123,161" />
+		<button id="KEY_TV" label="HOME + BACK" pos="122,55" />
+		<button id="KEY_RADIO" label="HOME + 0" pos="84,411" />
+		<button id="KEY_PVR" label="HOME + RECORD" pos="43,411" />
+		<button id="KEY_HELP" label="HOME + MENU" pos="39,53" />
+		<button id="KEY_TEXT" label="HOME + EPG" pos="43,272" />
+		<button id="KEY_AUDIO" label="HOME + INFO" pos="83,272" />
+		<button id="KEY_SUBTITLE" label="HOME + SEARCH" pos="122,275" />
+		<button id="KEY_SLEEP" label="HOME + POWER" pos="39,15" />
+	</rc>
+</rcs>
