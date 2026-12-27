@@ -4,9 +4,13 @@
 	<remote model="9911lx" rcType="0" codeName="protek2" displayName="9911lx" />
 	<remote model="9920lx" rcType="0" codeName="protek2" displayName="9920lx" />
 	<remote model="alien5" rcType="0" codeName="amiko3" displayName="Alien 5" />
+	<remote model="allwinnerh6" rcType="0" codeName="allwinnersd" displayName="Allwinner H6 SD" />
+	<remote model="allwinnerh616" rcType="0" codeName="allwinnersd" displayName="Allwinner H616 SD" />
 	<remote model="amikoa3" rcType="0" codeName="amiko7" displayName="Amiko A3" />
-	<remote model="amlx3sd" rcType="0" codeName="amlx3sd" displayName="Amlogic S905X3 SD" />
-	<remote model="amlx4sd" rcType="0" codeName="amlx3sd" displayName="Amlogic S905X4 SD" />
+	<remote model="amikoa5combo" rcType="0" codeName="amiko3" displayName="Amiko A5 Combo" image="amlgxlsd" />
+	<remote model="amlgxlsd" rcType="0" codeName="amlogicsd" displayName="Amlogic S905 SD" />
+	<remote model="amlx3sd" rcType="0" codeName="amlogicsd" displayName="Amlogic S905X3 SD" />
+	<remote model="amlx4sd" rcType="0" codeName="amlogicsd" displayName="Amlogic S905X4 SD" />
 	<remote model="anadol4k" rcType="0" codeName="anadol1" displayName="Anadol 4K" />
 	<remote model="anadol4kv2" rcType="0" codeName="anadol1" displayName="Anadol 4K V2" />
 	<remote model="anadol4kcombo" rcType="0" codeName="anadol1" displayName="Anadol Combo 4K UHD" />
@@ -21,6 +25,7 @@
 	<remote model="atemio6100" rcType="0" codeName="ini4" displayName="Atemio 6100" />
 	<remote model="atemio6200" rcType="0" codeName="ini4" displayName="Atemio 6200" />
 	<remote model="atemionemesis" rcType="0" codeName="ini4" displayName="Atemio Nemesis" />
+	<remote model="axasa1hd4k" rcType="0" codeName="allwinnersd" displayName="Axas A1 HD 4K" image="allwinnerh616" />
 	<remote model="axashis4kcombo" rcType="0" codeName="axas1" displayName="Axashis 4K Combo" />
 	<remote model="axashis4kcomboplus" rcType="0" codeName="axas1" displayName="Axashis 4K Combo Plus" />
 	<remote model="axashisc4k" rcType="0" codeName="axas2" displayName="Axashis C4K" />
@@ -149,6 +154,7 @@
 	<remote model="mago" rcType="0" codeName="relook" displayName="Mago" />
 	<remote model="maram9" rcType="0" codeName="odinm9" displayName="Maram9" />
 	<remote model="marvel1" rcType="0" codeName="visionnet" displayName="Marvel 1" />
+	<remote model="maxytecinfinitydark" rcType="0" codeName="allwinnersd" displayName="Maxytec Infinity Dark" image="allwinnerh6" />
 	<remote model="mediaart200hd" rcType="0" codeName="iqon1" displayName="MediaArt 200HD" />
 	<remote model="mediabox4k" rcType="0" codeName="mediabox4k" displayName="Mediabox 4k M7L" />
 	<remote model="megaforce2" rcType="0" codeName="megasat1" displayName="Force 2" />
@@ -161,10 +167,13 @@
 	<remote model="mbtwin" rcType="0" codeName="ini3" displayName="MB Twin" />
 	<remote model="mbultra" rcType="0" codeName="ini3" displayName="MB Ultra" />
 	<remote model="mediabox" rcType="0" codeName="mediabox" displayName="Mediabox" />
+	<remote model="mutantxtreamz" rcType="0" codeName="allwinnersd" displayName="Mutant XtreamZ" image="allwinnerh616" />
 	<remote model="octagon1008" rcType="0" codeName="hs9510" displayName="Octagon 1008" />
 	<remote model="odin2hybrid" rcType="0" codeName="ax1" displayName="Odin 2 Hybrid" />
 	<remote model="odinplus" rcType="0" codeName="ax1" displayName="Odin Plus" />
-	<remote model="odroidc2" rcType="0" codeName="hardkernel" displayName="Odroid C2" />
+	<remote model="odroidc2" rcType="0" codeName="hardkernel" displayName="Odroid C2" image="amlgxlsd" />
+	<remote model="odroidn2" rcType="0" codeName="hardkernel" displayName="Odroid N2" image="amlx3sd" />
+	<remote model="odroidn2plus" rcType="0" codeName="hardkernel" displayName="Odroid N2+" image="amlx3sd" />
 	<remote model="og2ott4k" rcType="0" codeName="qviart6" displayName="OG2 OTT 4K" />
 	<remote model="og2s4k" rcType="0" codeName="qviart8" displayName="OG2 2S 4K" />
 	<remote model="opticumtt" rcType="0" codeName="ini8" displayName="Opticumtt" />
@@ -228,6 +237,7 @@
 	<remote model="sx988" rcType="0" codeName="octagon2" displayName="sx988" />
 	<remote model="ip8" rcType="0" codeName="anadol4" displayName="ip8" />
 	<remote model="t2cable" rcType="0" codeName="evo4" displayName="T2 Cable" />
+	<remote model="t95max" rcType="0" codeName="allwinnersd" displayName="T95 Max" image="allwinnerh6" />
 	<remote model="tiviaraplus" rcType="0" codeName="tiviar1" displayName="Tiviara Plus" />
 	<remote model="tiviarmin" rcType="0" codeName="tiviar1" displayName="Tiviarmin" />
 	<remote model="tm2t" rcType="0" codeName="tm1" displayName="TM 2Tt" />
@@ -287,6 +297,7 @@
 	<remote model="worldvisionf1plus" rcType="0" codeName="iqon2" displayName="World Vision F1 Plus" />
 	<remote model="x1plus" rcType="0" codeName="evo3" displayName="X1 Plus" />
 	<remote model="x2plus" rcType="0" codeName="evo2" displayName="X2 Plus" />
+	<remote model="x96q" rcType="0" codeName="allwinnersd" displayName="X96Q" image="allwinnerh616" />
 	<remote model="xcombo" rcType="0" codeName="evo3" displayName="X Combo" />
 	<remote model="xpeedlx1" rcType="0" codeName="ini4" displayName="XpeedlX" />
 	<remote model="xpeedlx2" rcType="0" codeName="ini4" displayName="XpeedlX" />
