@@ -3,6 +3,7 @@
 	<remote model="9910lx" rcType="0" codeName="protek2" displayName="9910lx" />
 	<remote model="9911lx" rcType="0" codeName="protek2" displayName="9911lx" />
 	<remote model="9920lx" rcType="0" codeName="protek2" displayName="9920lx" />
+	<remote model="abcomtwo" rcType="30" codeName="abcomtwo" displayName="AB-COM Two" />
 	<remote model="alien5" rcType="0" codeName="amiko3" displayName="Alien 5" />
 	<remote model="allwinnerh6" rcType="0" codeName="allwinnersd" displayName="Allwinner H6 SD" />
 	<remote model="allwinnerh616" rcType="0" codeName="allwinnersd" displayName="Allwinner H616 SD" />
