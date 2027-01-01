@@ -305,6 +305,7 @@
 	<remote model="xpeedlx1" rcType="0" codeName="ini4" displayName="XpeedlX" />
 	<remote model="xpeedlx2" rcType="0" codeName="ini4" displayName="XpeedlX" />
 	<remote model="xpeedlx3" rcType="0" codeName="ini4" displayName="XpeedlX3" />
+	<remote model="xsariusq8" rcType="30" codeName="xsariusq8" displayName="Xsarius Q8" />
 	<remote model="inihde2" rcType="3" codeName="ini2" displayName="HDx 0x0933 Code set" />
 	<remote model="inihdp" rcType="3" codeName="ini2" displayName="HDx 0x0933 Code set" />
 	<remote model="inihdx" rcType="3" codeName="ini2" displayName="HDx 0x0933 Code set" />

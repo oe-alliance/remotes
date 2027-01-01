@@ -1,0 +1,41 @@
+<rcs>
+	<rc>
+		<button id="KEY_POWER" label="STANDBY" pos="22,42" />
+		<button id="KEY_REWIND" label="REWIND" pos="23,73" />
+		<button id="KEY_PLAYPAUSE" label="PLAY/PAUSE" pos="60,73" />
+		<button id="KEY_FASTFORWARD" label="FASTFORWARD" pos="98,73" />
+		<button id="KEY_EPG" label="GUIDE" pos="22,105" />
+		<button id="KEY_HELP" label="ASSISTANT" pos="60,105" />
+		<button id="KEY_RECORD" label="RECORD" pos="98,105" />
+		<button id="KEY_CHANNELDOWN" label="CH-" pos="23,137" />
+		<button id="KEY_UP" label="UP" pos="60,135" />
+		<button id="KEY_CHANNELUP" label="CH+" pos="98,137" />
+		<button id="KEY_LEFT" label="LEFT" pos="26,170" />
+		<button id="KEY_OK" label="OK" pos="60,170" />
+		<button id="KEY_RIGHT" label="RIGHT" pos="95,170" />
+		<button id="KEY_VOLUMEDOWN" label="VOL-" pos="23,203" />
+		<button id="KEY_DOWN" label="DOWN" pos="60,204" />
+		<button id="KEY_VOLUMEUP" label="VOL+" pos="98,203" />
+		<button id="KEY_EXIT" label="BACK" pos="29,237" />
+		<button id="KEY_MEDIA" label="HOME" pos="61,237" />
+		<button id="KEY_MENU" label="MENU" pos="92,238" />
+		<button id="KEY_OPTION" label="YOUTUBE" pos="33,269" />
+		<button id="KEY_TV" label="LIVE TV" pos="89,269" />
+		<button id="KEY_1" label="1" pos="24,298" />
+		<button id="KEY_2" label="2" pos="61,298" />
+		<button id="KEY_3" label="3" pos="98,298" />
+		<button id="KEY_4" label="4" pos="24,327" />
+		<button id="KEY_5" label="5" pos="61,327" />
+		<button id="KEY_6" label="6" pos="98,327" />
+		<button id="KEY_7" label="7" pos="24,355" />
+		<button id="KEY_8" label="8" pos="61,355" />
+		<button id="KEY_9" label="9" pos="98,355" />
+		<button id="KEY_INFO" label="INFO" pos="25,384" />
+		<button id="KEY_0" label="0" pos="61,384" />
+		<button id="KEY_DELETE" label="DELETE" pos="98,384" />
+		<button id="KEY_RED" label="RED" pos="23,409" />
+		<button id="KEY_GREEN" label="GREEN" pos="49,409" />
+		<button id="KEY_YELLOW" label="YELLOW" pos="75,409" />
+		<button id="KEY_BLUE" label="BLUE" pos="101,409" />
+	</rc>
+</rcs>
